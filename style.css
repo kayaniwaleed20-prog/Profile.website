@@ -1,0 +1,142 @@
+/* Custom Styles for GTTI College Lahore */
+:root {
+    --primary-color: #e6e8eb;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --info-color: #0dcaf0;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+}
+
+/* Add background image to the navigation bar */
+.navbar {
+    background-image: url('https://lh3.googleusercontent.com/gps-cs-s/AC9h4npDakGKvEBVE0fJIKbmSVNkcMmSdsqqyhXs_7K8OniCMD_OSKMznKHjRUnTut-c2kSz6FU9MSL极端的LfTBy4A3fWADeLv1kaKQ_EOVmHSo极端的P1mi8ar-cNrlt886wsRk5TcbbCduF8lhgS_Q=s680-w680-h510-rw');
+}
+
+/* Base Styles */
+body {
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    background-image: url('https://lh3.googleusercontent.com/gps-cs-s/AC9h4nqCeEWHhuj6dkIl0ek3VKvjgn7KfTv-rObjE2Y0vVAWTT7Zh-GZiwUDVSMEULvWMBUWYRQaIHZadjO8qbV9iUp12F6JDVLS13rXBIwhXEP3QKhGweIvZ0rMN7KjiIXvEbbEWbg0QQ=s680-w680-h510-rw');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Navigation Enhancements */
+.navbar-brand {
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('https://lh3.googleusercontent.com/gps-cs-s/AC9h4npDakGKvEBVE0fJIKbmSVNkcMmSdsqqyhXs_7K8OniCMD_OSKM极端的znKHjRUnTut-c2kSz6FU9MSLfTBy4A3fWADeLv1kaKQ_EOVmHSoP1mi8ar-cNrlt886wsRk5TcbbCduF8lhgS_Q=s680-w680-h510-rw');
+    background-size: cover;
+    background-position: center;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+}
+
+.min-vh-75 {
+    min-height: 75vh;
+}
+
+/* Feature Cards */
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    background: var(--bs-body-bg);
+    border: 1px solid var(--bs-border-color);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.1);
+}
+
+/* Counter Animation */
+.counter {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Button Enhancements */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 60vh;
+        text-align: center;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .display-5 {
+        font-size: 1.75rem;
+    }
+    
+    .counter {
+        font-size: 2rem;
+    }
+}
+
+/* Loading Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}

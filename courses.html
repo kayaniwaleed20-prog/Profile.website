@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTTI College - Courses</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="styleshe
+    
+    et" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">GTTI College</a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="container mt-5 pt-5">
+        <!-- Page Header -->
+        <section class="py-5 bg-dark text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-3">Our Courses</h1>
+                <p class="lead text-muted">Discover comprehensive programs designed to shape your future</p>
+            </div>
+        </section>
+
+        <!-- Course Filters -->
+        <section class="py-4 bg-secondary">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+                            <button class="btn btn-primary filter-btn active" data-filter="all">All Courses</button>
+                            <button class="btn btn-outline-primary filter-btn" data-filter="undergraduate">Undergraduate</button>
+                            <button class="btn btn-outline-primary filter-btn" data-filter="graduate">Graduate</button>
+                            <button class="btn btn-outline-primary filter-btn" data-filter="technology">Technology</button>
+                            <button class="btn btn-outline-primary filter-btn" data-filter="business">Business</button>
+                            <button class="btn btn-outline-primary filter-btn" data-filter="engineering">Engineering</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Grid -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4" id="coursesGrid">
+                    <!-- Existing Courses -->
+                    <div class="col-lg-4 col-md-6 course-item" data-category="undergraduate technology">
+                        <div class="card h-100">
+                            <div class="card-header bg-primary text-white">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-code me-3 fa-2x"></i>
+                                    <div>
+                                        <h5 class="mb-0">Computer Science</h5>
+                                        <small class="opacity-75">Bachelor's Degree</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">Comprehensive program covering programming languages, algorithms, data structures, software engineering, and computer systems.</p>
+                                <div class="course-details mb-3">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <strong>1 Year</strong>
+                                            <div class="text-muted small">Duration</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>128</strong>
+                                            <div class="text-muted small">Credit Hours</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>Fall/Spring</strong>
+                                            <div class="text-muted small">Intake</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="course-highlights">
+                                    <h6 class="text-primary">Key Features:</h6>
+                                    <ul class="list-unstyled">
+                                        <li><i class="fas fa-check text-success me-2"></i>Modern Programming Languages</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>AI & Machine Learning</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Industry Internships</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Research Projects</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#courseModal" 
+                                        data-course="Computer Science">
+                                    <i class="fas fa-info-circle me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- New Courses -->
+                    <div class="col-lg-4 col-md-6 course-item" data-category="undergraduate technology">
+                        <div class="card h-100">
+                            <div class="card-header bg-warning text-dark">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-tools me-3 fa-2x"></i>
+                                    <div>
+                                        <h5 class="mb-0">Electrician</h5>
+                                        <small class="opacity-75">Diploma</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">Learn the fundamentals of electrical systems, wiring, and safety protocols.</p>
+                                <div class="course-details mb-3">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <strong>1 Year</strong>
+                                            <div class="text-muted small">Duration</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>40</strong>
+                                            <div class="text-muted small">Credit Hours</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>Fall/Spring</strong>
+                                            <div class="text-muted small">Intake</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#courseModal" 
+                                        data-course="Electrician">
+                                    <i class="fas fa-info-circle me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 course-item" data-category="undergraduate technology">
+                        <div class="card h-100">
+                            <div class="card-header bg-success text-white">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-wrench me-3 fa-2x"></i>
+                                    <div>
+                                        <h5 class="mb-0">Welding</h5>
+                                        <small class="opacity-75">Diploma</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">Hands-on training in various welding techniques and safety practices.</p>
+                                <div class="course-details mb-3">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <strong>1 Year</strong>
+                                            <div class="text-muted small">Duration</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>40</strong>
+                                            <div class="text-muted small">Credit Hours</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>Fall/Spring</strong>
+                                            <div class="text-muted small">Intake</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#courseModal" 
+                                        data-course="Welding">
+                                    <i class="fas fa-info-circle me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 course-item" data-category="undergraduate technology">
+                        <div class="card h-100">
+                            <div class="card-header bg-danger text-white">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-university me-3 fa-2x"></i>
+                                    <div>
+                                        <h5 class="mb-0">Banking & Finance</h5>
+                                        <small class="opacity-75">Diploma</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">Comprehensive program covering financial principles, banking operations, and investment strategies.</p>
+                                <div class="course-details mb-3">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <strong>1 Year</strong>
+                                            <div class="text-muted small">Duration</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>40</strong>
+                                            <div class="text-muted small">Credit Hours</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>Fall/Spring</strong>
+                                            <div class="text-muted small">Intake</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn btn-danger w-100" data-bs-toggle="modal" data-bs-target="#courseModal" 
+                                        data-course="Banking & Finance">
+                                    <i class="fas fa-info-circle me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 course-item" data-category="undergraduate technology">
+                        <div class="card h-100">
+                            <div class="card-header bg-info text-white">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-cogs me-3 fa-2x"></i>
+                                    <div>
+                                        <h5 class="mb-0">CNC Machine</h5>
+                                        <small class="opacity-75">Diploma</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <p class="card-text">Training in CNC machine operation, programming, and maintenance.</p>
+                                <div class="course-details mb-3">
+                                    <div class="row text-center">
+                                        <div class="col-4">
+                                            <strong>1 Year</strong>
+                                            <div class="text-muted small">Duration</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>40</strong>
+                                            <div class="text-muted small">Credit Hours</div>
+                                        </div>
+                                        <div class="col-4">
+                                            <strong>Fall/Spring</strong>
+                                            <div class="text-muted small">Intake</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-footer">
+                                <button class="btn btn-info w-100" data-bs-toggle="modal" data-bs-target="#courseModal" 
+                                        data-course="CNC Machine">
+                                    <i class="fas fa-info-circle me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Detail Modal -->
+        <div class="modal fade" id="courseModal" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="courseModalTitle">Course Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body" id="courseModalBody">
+                        <!-- Course details will be populated by JavaScript -->
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <a href="admissions.html" class="btn btn-primary">Apply Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-dark text-light py-5">
+            <div class="container text-center">
+                <p>&copy; 2025 GITI College. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

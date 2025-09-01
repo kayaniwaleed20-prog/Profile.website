@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTTI College - Admissions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">GTTI College</a>
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content -->
+    <main class="container mt-5 pt-5">
+        <!-- Page Header -->
+        <section class="py-5 bg-primary text-white text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-3">Admissions</h1>
+                <p class="lead">Your journey to excellence starts here. Join GITI College Lahore today!</p>
+            </div>
+        </section>
+
+        <!-- Admission Campaign -->
+        <section class="py-5 bg-dark">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="campaign-content">
+                            <div class="badge bg-primary mb-3">
+                                <i class="fas fa-fire me-2"></i>Limited Time Offer
+                            </div>
+                            <h2 class="display-5 fw-bold mb-4">Early Bird Admission Campaign</h2>
+                            <p class="lead mb-4">Apply now and get:</p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-3"></i>
+                                    <strong>25% Scholarship</strong> on first semester fees
+                                </li>
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-3"></i>
+                                    <strong>Free Registration</strong> (Save PKR 5,000)
+                                </li>
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-3"></i>
+                                    <strong>Priority Seat Allocation</strong>
+                                </li>
+                                <li class="mb-2">
+                                    <i class="fas fa-check-circle text-success me-3"></i>
+                                    <strong>Free Orientation Kit</strong>
+                                </li>
+                            </ul>
+                            <div class="d-flex flex-wrap gap-3">
+                                <button class="btn btn-primary btn-lg" onclick="scrollToApplication()">
+                                    <i class="fas fa-paper-plane me-2"></i>Apply Now
+                                </button>
+                                <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal"
+                                    data-bs-target="#requirementsModal">
+                                    <i class="fas fa-list-check me-2"></i>View Requirements
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center">
+                        <div class="campaign-timer bg-secondary p-4 rounded">
+                            <h4 class="text-primary mb-3">Campaign Ends In:</h4>
+                            <div class="row text-center">
+                                <div class="col-3">
+                                    <div class="timer-box">
+                                        <span class="display-6 fw-bold text-warning" id="days">30</span>
+                                        <div class="small text-muted">DAYS</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="timer-box">
+                                        <span class="display-6 fw-bold text-warning" id="hours">12</span>
+                                        <div class="small text-muted">HOURS</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="timer-box">
+                                        <span class="display-6 fw-bold text-warning" id="minutes">45</span>
+                                        <div class="small text-muted">MINUTES</div>
+                                    </div>
+                                </div>
+                                <div class="col-3">
+                                    <div class="timer-box">
+                                        <span class="display-6 fw-bold text-warning" id="seconds">30</span>
+                                        <div class="small text-muted">SECONDS</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Process -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h2 class="display-5 fw-bold mb-3">Admission Process</h2>
+                        <p class="lead text-muted">Simple steps to secure your future</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-3">
+                        <div class="process-step text-center">
+                            <div class="step-number bg-primary text-white mb-3">1</div>
+                            <div class="step-icon mb-3">
+                                <i class="fas fa-file-alt text-primary fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Submit Application</h5>
+                            <p class="text-muted">Complete the online application form with required documents</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="process-step text-center">
+                            <div class="step-number bg-primary text-white mb-3">2</div>
+                            <div class="step-icon mb-3">
+                                <i class="fas fa-user-check text-primary fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Document Verification</h5>
+                            <p class="text-muted">Our admission team will verify your submitted documents</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="process-step text-center">
+                            <div class="step-number bg-primary text-white mb-3">3</div>
+                            <div class="step-icon mb-3">
+                                <i class="fas fa-clipboard-check text-primary fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Assessment</h5>
+                            <p class="text-muted">Take the entrance test or interview based on your program</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="process-step text-center">
+                            <div class="step-number bg-success text-white mb-3">4</div>
+                            <div class="step-icon mb-3">
+                                <i class="fas fa-graduation-cap text-success fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Enrollment</h5>
+                            <p class="text-muted">Confirm your admission and start your academic journey</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eligibility Criteria -->
+        <section class="py-5 bg-secondary">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-12 text-center">
+                        <h2 class="display-5 fw-bold mb-3">Eligibility Criteria</h2>
+                        <p class="lead text-muted">Check if you meet our admission requirements</p>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card h-100">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0">
+                                    <i class="fas fa-user-graduate me-2"></i>Undergraduate Programs
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled">
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Minimum qualification:</strong> Intermediate (12th grade) or equivalent
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Minimum marks:</strong> 50% in intermediate
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Age limit:</strong> 17-25 years
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Entrance test:</strong> Required for competitive programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="card h-100">
+                            <div class="card-header bg-success text-white">
+                                <h5 class="mb-0">
+                                    <i class="fas fa-user-tie me-2"></i>Graduate Programs
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled">
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Minimum qualification:</strong> Bachelor's degree (16 years education)
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Minimum CGPA:</strong> 2.5/4.0 or equivalent
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Work experience:</strong> Preferred for MBA programs
+                                    </li>
+                                    <li class="mb-3">
+                                        <i class="fas fa-check-circle text-success me-2"></i>
+                                        <strong>Interview:</strong> Required for all graduate programs
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Form -->
+        <section class="py-5" id="applicationSection">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card">
+                            <div class="card-header bg-primary text-white text-center">
+                                <h3 class="mb-0">
+                                    <i class="fas fa-file-alt me-2"></i>Online Application Form
+                                </h3>
+                                <p class="mb-0 mt-2">Fill out the form below to begin your admission process</p>
+                            </div>
+                            <div class="card-body">
+                                <form id="admissionForm" class="needs-validation" novalidate>
+                                    <div class="row g-3">
+                                        <!-- Personal Information -->
+                                        <div class="col-12">
+                                            <h5 class="text-primary border-bottom pb-2 mb-3">Personal Information</h5>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="firstName" class="form-label">First Name <span
+                                                    class="text-danger">*</span></label>
+                                            <input type="text" class="form-control" id="firstName" required>
+                                            <div class="invalid-feedback">Please provide a valid first name.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="lastName" class="form-label">Last Name <span
+                                                    class="text-danger">*</span></label>
+                                            <input type="text" class="form-control" id="lastName" required>
+                                            <div class="invalid-feedback">Please provide a valid last name.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="email" class="form-label">Email Address <span
+                                                    class="text-danger">*</span></label>
+                                            <input type="email" class="form-control" id="email" required>
+                                            <div class="invalid-feedback">Please provide a valid email address.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="phone" class="form-label">Phone Number <span
+                                                    class="text-danger">*</span></label>
+                                            <input type="tel" class="form-control" id="phone" required>
+                                            <div class="invalid-feedback">Please provide a valid phone number.</div>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <label for="address" class="form-label">Address <span
+                                                    class="text-danger">*</span></label>
+                                            <textarea class="form-control" id="address" rows="3" required></textarea>
+                                            <div class="invalid-feedback">Please provide your address.</div>
+                                        </div>
+
+                                        <!-- Academic Information -->
+                                        <div class="col-12">
+                                            <h5 class="text-primary border-bottom pb-2 mb-3 mt-4">Academic Information
+                                            </h5>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="program" class="form-label">Desired Program <span
+                                                    class="text-danger">*</span></label>
+                                            <select class="form-select" id="program" required>
+                                                <option value="">Choose a program...</option>
+                                                <option value="computer-science">Computer Science</option>
+                                                <option value="business-admin">Business Administration</option>
+                                                <option value="electrical-eng">Electrical Engineering</option>
+                                                <option value="mechanical-eng">Mechanical Engineering</option>
+                                                <option value="mba">MBA</option>
+                                                <option value="information-tech">Information Technology</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select a program.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="intake" class="form-label">Preferred Intake <span
+                                                    class="text-danger">*</span></label>
+                                            <select class="form-select" id="intake" required>
+                                                <option value="">Choose intake...</option>
+                                                <option value="fall-2025">Fall 2025</option>
+                                                <option value="spring-2026">Spring 2026</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select an intake.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="lastQualification" class="form-label">Last Qualification <span
+                                                    class="text-danger">*</span></label>
+                                            <select class="form-select" id="lastQualification" required>
+                                                <option value="">Choose qualification...</option>
+                                                <option value="intermediate">Intermediate</option>
+                                                <option value="bachelors">Bachelor's Degree</option>
+                                                <option value="masters">Master's Degree</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select your qualification.</div>
+                                        </div>
+
+                                        <div class="col-md-6">
+                                            <label for="percentage" class="form-label">Percentage/CGPA <span
+                                                    class="text-danger">*</span></label>
+                                            <input type="text" class="form-control" id="percentage"
+                                                placeholder="e.g., 85% or 3.5 CGPA" required>
+                                            <div class="invalid-feedback">Please provide your marks.</div>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="terms" required>
+                                                <label class="form-check-label" for="terms">
+                                                    I agree to the <a href="#" class="text-primary">Terms and
+                                                        Conditions</a> and
+                                                    <a href="#" class="text-primary">Privacy Policy</a> <span
+                                                        class="text-danger">*</span>
+                                                </label>
+                                                <div class="invalid-feedback">You must agree to the terms and
+                                                    conditions.</div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12 text-center">
+                                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                                <i class="fas fa-paper-plane me-2"></i>Submit Application
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Requirements Modal -->
+        <div class="modal fade" id="requirementsModal" tabindex="-1">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">
+                            <i class="fas fa-list-check me-2"></i>Required Documents
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h6 class="text-primary">For Undergraduate Programs:</h6>
+                        <ul class="list-unstyled mb-4">
+                            <li><i class="fas fa-check text-success me-2"></i>Intermediate/A-Level certificates</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Detailed marks sheet</li>
+                            <li><i class="fas fa-check text-success me-2"></i>CNIC copy</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Passport size photographs</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Character certificate</li>
+                        </ul>
+
+                        <h6 class="text-primary">For Graduate Programs:</h6>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success me-2"></i>Bachelor's degree certificate</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Official transcript</li>
+                            <li><i class="fas fa-check text-success me-2"></i>CNIC copy</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Passport size photographs</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Work experience certificate (if
+                                applicable)</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Two recommendation letters</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container text-center">
+            <p>&copy; 2025 GTTI College. All rights reserved.</p>
+
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
